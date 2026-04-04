@@ -12,6 +12,7 @@
 | BTS | https://jammanbogem-hsy.github.io/bts-v2 |
 | 두쫀쿠 | https://jammanbogem-hsy.github.io/dujjonku |
 | 달리기 러닝 (v2) | https://jammanbogem-hsy.github.io/running-v2 |
+| 러닝 자세 | https://jammanbogem-hsy.github.io/running-posture |
 
 ---
 
